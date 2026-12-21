@@ -3,8 +3,8 @@
 | Conquista | Como se ganha | Situação |
 | --- | --- | --- |
 | Quickdraw | Fechar uma issue ou PR em até 5 minutos depois de abrir | Feito: issue #1, aberta e fechada em 1 segundo |
-| Pull Shark | PRs abertos por você e mesclados (2, 16, 128, 1024) | Pendente: precisa de PRs |
-| Pair Extraordinaire | Commits com coautoria em PRs mesclados (1, 10, 24, 48) | Pendente: precisa de PRs |
+| Pull Shark | PRs abertos por você e mesclados (2, 16, 128, 1024) | Feito: 16 PRs mesclados (#2 a #17) |
+| Pair Extraordinaire | Commits com coautoria em PRs mesclados (1, 10, 24, 48) | Feito: 16 PRs mesclados (#2 a #17) |
 | YOLO | Mesclar um PR sem a revisão que foi pedida a um colaborador | Precisa de uma segunda conta ou de um colaborador |
 | Galaxy Brain | Respostas aceitas em Discussions (2, 8, 16, 32) | Depende de outras pessoas aceitarem as respostas |
 | Starstruck | Um repositório com estrelas (16, 128, 512, 4096) | Depende de outras pessoas darem estrela |
@@ -30,3 +30,4 @@ As conquistas podem levar até 24 horas para aparecer no perfil.
 - PR 13 de 16: Pull Shark e Pair Extraordinaire.
 - PR 14 de 16: Pull Shark e Pair Extraordinaire.
 - PR 15 de 16: Pull Shark e Pair Extraordinaire.
+- PR 16 de 16: Pull Shark e Pair Extraordinaire.
