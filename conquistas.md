@@ -20,3 +20,4 @@ As conquistas podem levar até 24 horas para aparecer no perfil.
 - PR 3 de 16: Pull Shark e Pair Extraordinaire.
 - PR 4 de 16: Pull Shark e Pair Extraordinaire.
 - PR 5 de 16: Pull Shark e Pair Extraordinaire.
+- PR 6 de 16: Pull Shark e Pair Extraordinaire.
