@@ -15,3 +15,4 @@ As conquistas podem levar até 24 horas para aparecer no perfil.
 ## Registro
 
 - Issue #1: Quickdraw.
+- PR 1 de 16: Pull Shark e Pair Extraordinaire.
